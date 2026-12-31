@@ -1,0 +1,387 @@
+Skip to
+content
+
+Venkataramana · Linked to Colab · 3h ago · 6 views · Private
+notebooke0feb791d5
+
+Edit in Colab
+
+Download
+notebooke0feb791d5
+Logs
+Running for 9937.0s
+Accelerator
+GPU T4 x2
+
+Environment
+Latest Container Image
+
+Output
+0 B
+
+Time
+#
+Log Message
+7.1s	0	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.1s	1	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.1s	2	0.00s - to python to disable frozen modules.
+7.1s	3	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.7s	4	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.7s	5	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.7s	6	0.00s - to python to disable frozen modules.
+7.7s	7	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.7s	8	Writing train_jlfm_376m_8k.py
+34.7s	9	[Auto-DDP] Launching across 2 GPUs via torchrun...
+36.4s	10	
+36.4s	11	*****************************************
+36.4s	12	Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+36.4s	13	*****************************************
+46.4s	14	
+tokenizer_config.json:   0%|                          | 0.00/339 [00:00<?, ?B/s]
+tokenizer_config.json: 100%|███████████████████| 339/339 [00:00<00:00, 1.30MB/s]
+47.2s	15	
+tokenizer.json:   0%|                               | 0.00/2.72M [00:00<?, ?B/s]
+tokenizer.json: 100%|███████████████████████| 2.72M/2.72M [00:00<00:00, 155MB/s]
+48.4s	16	[Init] Downloading shared 8K val_cache.pt from VenkataRamanaKurumallajaddangi/jlfm-100m-8k...
+48.9s	17	
+50.2s	18	
+val_cache.pt: reconstructing file:   0%|           |  0.00B /  527kB            [A
+val_cache.pt: downloading bytes:                            |  0.00B            
+val_cache.pt: downloading bytes: ██████▋                    |  130kB            
+50.4s	19	
+val_cache.pt: reconstructing file: 100%|███████████|  527kB /  527kB            [A
+val_cache.pt: downloading bytes: ████████████               |  234kB, 12.6kB/s  
+val_cache.pt: downloading bytes: ███████████████████████████|  234kB, 22.5kB/s  
+val_cache.pt: downloading bytes: ███████████████████████████|  234kB, 22.5kB/s  
+50.4s	20	
+val_cache.pt: reconstructing file: 100%|███████████|  527kB /  527kB, 50.7kB/s  
+51.1s	21	
+52.9s	22	
+jlfm_376m_8k_init.pt: reconstructing file:   0%|   |  0.00B / 1.50GB            [A
+jlfm_376m_8k_init.pt: downloading bytes:                    |  0.00B            
+jlfm_376m_8k_init.pt: downloading bytes: ▎                  | 22.0MB            
+jlfm_376m_8k_init.pt: downloading bytes: ▋                  | 54.7MB, 2.12MB/s  
+jlfm_376m_8k_init.pt: downloading bytes: █                  | 88.7MB, 5.23MB/s  
+jlfm_376m_8k_init.pt: downloading bytes: █▌                 |  127MB, 8.44MB/s  
+53.0s	23	
+jlfm_376m_8k_init.pt: reconstructing file:   9%|▎  |  134MB / 1.50GB            [A
+jlfm_376m_8k_init.pt: downloading bytes: ██                 |  159MB, 12.0MB/s  
+53.2s	24	
+jlfm_376m_8k_init.pt: reconstructing file:  18%|▌  |  273MB / 1.50GB, 12.8MB/s  [A
+jlfm_376m_8k_init.pt: downloading bytes: ██▌                |  198MB, 14.9MB/s  
+jlfm_376m_8k_init.pt: downloading bytes: ███                |  247MB, 18.5MB/s  
+53.4s	25	
+jlfm_376m_8k_init.pt: reconstructing file:  24%|▋  |  366MB / 1.50GB, 25.8MB/s  [A
+jlfm_376m_8k_init.pt: downloading bytes: ███▋               |  288MB, 22.9MB/s  
+53.6s	26	
+jlfm_376m_8k_init.pt: reconstructing file:  31%|▉  |  463MB / 1.50GB, 34.1MB/s  [A
+jlfm_376m_8k_init.pt: downloading bytes: ████▏              |  330MB, 26.6MB/s  
+54.3s	27	
+jlfm_376m_8k_init.pt: reconstructing file:  51%|█▌ |  768MB / 1.50GB, 47.4MB/s  [A
+jlfm_376m_8k_init.pt: downloading bytes: █████              |  405MB, 33.2MB/s  
+jlfm_376m_8k_init.pt: downloading bytes: █████▋             |  449MB, 36.4MB/s  
+jlfm_376m_8k_init.pt: downloading bytes: ██████▎            |  497MB, 40.2MB/s  
+jlfm_376m_8k_init.pt: downloading bytes: ███████            |  557MB, 44.3MB/s  
+jlfm_376m_8k_init.pt: downloading bytes: ███████▋           |  605MB, 49.4MB/s  
+54.5s	28	
+jlfm_376m_8k_init.pt: reconstructing file:  74%|██▏| 1.11GB / 1.50GB, 67.6MB/s  [A
+jlfm_376m_8k_init.pt: downloading bytes: ████████▍          |  669MB, 56.2MB/s  
+54.9s	29	
+jlfm_376m_8k_init.pt: reconstructing file:  98%|██▉| 1.48GB / 1.50GB, 97.3MB/s  [A
+jlfm_376m_8k_init.pt: downloading bytes: ███████████████████|  686MB, 59.3MB/s  
+jlfm_376m_8k_init.pt: downloading bytes: ███████████████████|  686MB, 59.3MB/s  
+55.2s	30	
+jlfm_376m_8k_init.pt: reconstructing file: 100%|███| 1.50GB / 1.50GB,  131MB/s  
+61.6s	31	[Init] Downloaded VenkataRamanaKurumallajaddangi/jlfm-376m-8k/jlfm_376m_8k_init.pt
+69.0s	32	[Model] JLFM-376M-8K (376.00M params) | World=2 | Tok/Step=65,536 | Start Step=0/2,500 | cuda:0 (torch.float16)
+76.6s	33	[Step 0] Baseline 8K Val: 2.5933 | En:3.1447 Te:3.1532 Hi:2.8297 Co:1.2456
+76.8s	34	
+README.md:   0%|                                    | 0.00/26.4k [00:00<?, ?B/s]
+README.md: 100%|███████████████████████████| 26.4k/26.4k [00:00<00:00, 55.6MB/s]
+80.1s	35	
+Resolving data files:   0%|                            | 0/2410 [00:00<?, ?it/s]
+Resolving data files:   0%|                            | 0/2410 [00:00<?, ?it/s]
+Resolving data files: 100%|██████████████| 2410/2410 [00:00<00:00, 25116.22it/s]
+80.1s	36	
+Resolving data files: 100%|██████████████| 2410/2410 [00:00<00:00, 27296.86it/s]
+81.2s	37	
+README.md:   0%|                                    | 0.00/10.9k [00:00<?, ?B/s]
+README.md: 100%|███████████████████████████| 10.9k/10.9k [00:00<00:00, 25.7MB/s]
+82.9s	38	
+Resolving data files:   0%|                              | 0/41 [00:00<?, ?it/s]
+Resolving data files: 100%|██████████████████| 41/41 [00:00<00:00, 20389.67it/s]
+82.9s	39	
+Resolving data files:   0%|                              | 0/41 [00:00<?, ?it/s]
+Resolving data files: 100%|██████████████████| 41/41 [00:00<00:00, 22397.30it/s]
+85.4s	40	
+Resolving data files:   0%|                             | 0/100 [00:00<?, ?it/s]
+Resolving data files: 100%|████████████████| 100/100 [00:00<00:00, 25657.94it/s]
+85.4s	41	
+Resolving data files:   0%|                             | 0/100 [00:00<?, ?it/s]
+Resolving data files: 100%|████████████████| 100/100 [00:00<00:00, 26038.64it/s]
+86.6s	42	
+README.md:   0%|                                    | 0.00/1.30k [00:00<?, ?B/s]
+README.md: 100%|███████████████████████████| 1.30k/1.30k [00:00<00:00, 4.93MB/s]
+88.3s	43	
+Resolving data files:   0%|                              | 0/54 [00:00<?, ?it/s]
+Resolving data files: 100%|██████████████████| 54/54 [00:00<00:00, 24048.89it/s]
+88.4s	44	
+Resolving data files:   0%|                              | 0/54 [00:00<?, ?it/s]
+Resolving data files: 100%|██████████████████| 54/54 [00:00<00:00, 20878.73it/s]
+114.9s	45	Step     1/2500 | Loss: 2.8831 | GNorm: 0.47 | LR: 1.00e-06 | Tok/s: 2,621 | Seen: 0.1M | Time: 0.02h | VRAM: 8.4GB
+343.2s	46	Step    25/2500 | Loss: 2.9191 | GNorm: 0.46 | LR: 2.50e-05 | Tok/s: 6,888 | Seen: 1.6M | Time: 0.08h | VRAM: 8.7GB
+582.5s	47	Step    50/2500 | Loss: 2.7764 | GNorm: 0.62 | LR: 5.00e-05 | Tok/s: 6,848 | Seen: 3.3M | Time: 0.15h | VRAM: 8.7GB
+821.4s	48	Step    75/2500 | Loss: 3.0630 | GNorm: 0.44 | LR: 7.50e-05 | Tok/s: 6,859 | Seen: 4.9M | Time: 0.22h | VRAM: 8.7GB
+1060.4s	49	Step   100/2500 | Loss: 2.6457 | GNorm: 0.52 | LR: 1.00e-04 | Tok/s: 6,853 | Seen: 6.6M | Time: 0.28h | VRAM: 8.7GB
+1299.6s	50	Step   125/2500 | Loss: 2.7800 | GNorm: 0.44 | LR: 1.25e-04 | Tok/s: 6,849 | Seen: 8.2M | Time: 0.35h | VRAM: 8.7GB
+1538.3s	51	Step   150/2500 | Loss: 2.5287 | GNorm: 0.49 | LR: 1.50e-04 | Tok/s: 6,865 | Seen: 9.8M | Time: 0.41h | VRAM: 8.7GB
+1777.2s	52	Step   175/2500 | Loss: 2.7457 | GNorm: 0.52 | LR: 1.50e-04 | Tok/s: 6,858 | Seen: 11.5M | Time: 0.48h | VRAM: 8.7GB
+2016.2s	53	Step   200/2500 | Loss: 2.7389 | GNorm: 0.44 | LR: 1.50e-04 | Tok/s: 6,856 | Seen: 13.1M | Time: 0.55h | VRAM: 8.7GB
+2255.1s	54	Step   225/2500 | Loss: 3.0834 | GNorm: 0.47 | LR: 1.50e-04 | Tok/s: 6,860 | Seen: 14.7M | Time: 0.61h | VRAM: 8.7GB
+2493.8s	55	Step   250/2500 | Loss: 3.0222 | GNorm: 0.52 | LR: 1.49e-04 | Tok/s: 6,862 | Seen: 16.4M | Time: 0.68h | VRAM: 8.7GB
+2498.6s	56	
+2498.6s	57	=== Eval Step 250/2,500 | 8K Val: 2.6892 (Best: 2.5933) | En:3.2381 Te:3.2711 Hi:2.9286 Co:1.3190 | Stream Pass: En:1497/3157 Te:2366/6649 Hi:1332/3656 Co:342/587 ===
+2499.5s	58	  [EN]  is now being explored in some areas. The technology is being developed by the University of Texas at Austin, UT’s BAU Computer Science and 
+2500.1s	59	  [TE] కు ప్రాముఖ్యత ఉంది. తెలుగు భాష నుండి తెలుగు భాషకు ప్రాముఖ్యత ఉంది. ఇది తెలుగు భాషకు మరియు తెలుగు భాషకు ప్రాముఖ్యత ఉంది. తెలుగు భాషకు ప్రాముఖ
+2500.7s	60	  [HI]  के लिए भारत की सैन्य परमाणु ऊर्जा मंत्रालय ने 2027 में 5 देशों की सैन्य शक्ति में 5 प्रतिशत की उपस्थिति के साथ 5 देशों की सैन्य शक्ति में 5
+2501.2s	61	  [PY] 	return n.is_next() is None  def is_p(i: int) -> bool: 	return n.is_next() is None  def is_pow(i: int) -> bool:
+2501.2s	62	
+2751.6s	63	Step   275/2500 | Loss: 3.0839 | GNorm: 0.57 | LR: 1.49e-04 | Tok/s: 6,844 | Seen: 18.0M | Time: 0.75h | VRAM: 8.7GB
+2990.4s	64	Step   300/2500 | Loss: 2.7179 | GNorm: 0.42 | LR: 1.49e-04 | Tok/s: 6,863 | Seen: 19.7M | Time: 0.82h | VRAM: 8.7GB
+3228.9s	65	Step   325/2500 | Loss: 2.9472 | GNorm: 0.55 | LR: 1.48e-04 | Tok/s: 6,867 | Seen: 21.3M | Time: 0.88h | VRAM: 8.7GB
+3467.9s	66	Step   350/2500 | Loss: 2.9114 | GNorm: 0.46 | LR: 1.48e-04 | Tok/s: 6,858 | Seen: 22.9M | Time: 0.95h | VRAM: 8.7GB
+3707.2s	67	Step   375/2500 | Loss: 3.0125 | GNorm: 0.48 | LR: 1.47e-04 | Tok/s: 6,846 | Seen: 24.6M | Time: 1.02h | VRAM: 8.7GB
+3946.2s	68	Step   400/2500 | Loss: 2.7339 | GNorm: 0.48 | LR: 1.46e-04 | Tok/s: 6,854 | Seen: 26.2M | Time: 1.08h | VRAM: 8.7GB
+4184.8s	69	Step   425/2500 | Loss: 2.8987 | GNorm: 0.50 | LR: 1.45e-04 | Tok/s: 6,866 | Seen: 27.9M | Time: 1.15h | VRAM: 8.7GB
+4423.8s	70	Step   450/2500 | Loss: 2.5475 | GNorm: 0.43 | LR: 1.45e-04 | Tok/s: 6,855 | Seen: 29.5M | Time: 1.22h | VRAM: 8.7GB
+4662.7s	71	Step   475/2500 | Loss: 2.9598 | GNorm: 0.56 | LR: 1.44e-04 | Tok/s: 6,860 | Seen: 31.1M | Time: 1.28h | VRAM: 8.7GB
+4901.0s	72	Step   500/2500 | Loss: 2.8558 | GNorm: 0.48 | LR: 1.43e-04 | Tok/s: 6,874 | Seen: 32.8M | Time: 1.35h | VRAM: 8.7GB
+4905.8s	73	
+4905.8s	74	=== Eval Step 500/2,500 | 8K Val: 2.6995 (Best: 2.5933) | En:3.2540 Te:3.2747 Hi:2.9396 Co:1.3298 | Stream Pass: En:3061/6337 Te:4497/12754 Hi:2904/8298 Co:657/1142 ===
+4906.3s	75	  [EN]  is a vital part of the design of a program. It is important to understand what a product is and how it will affect one another. The most im
+4906.9s	76	  [TE] తో స్థిరమైన ప్రగతిని సాధించేందుకు భారతదేశంలోని విశ్వవిద్యాలయాలు ఎంతో ఉపయోగపడుతున్నాయి. భారతదేశంలో విద్యా రంగానికి ప్రాధాన్యత ఇవ్వడంతోపాటు వి
+4907.4s	77	  [HI]  परिषद (इसरो) संवाददाताओं के लिए एक मजबूत और मजबूत संचार की तलाश करने में व्यापक भूमिका निभाता है। यह संचार और अंतरिक्ष अनुसंधान परिषद (इसरो
+4908.0s	78	  [PY]     """    return True if n is prime     return False if n is prime     return False if n is prime     return False if n is prime  def is_pr
+4908.0s	79	
+4920.4s	80	
+Processing Files (0 / 0)      : |                  |  0.00B /  0.00B            
+4921.7s	81	
+New Data Upload               : |                  |  0.00B /  0.00B            [A
+4921.7s	82	
+4921.7s	83	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4921.7s	84	
+4921.8s	85	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+Processing Files (1 / 2)      :   0%|              |  527kB / 4.71GB, 51.3kB/s  
+4921.8s	86	
+4921.9s	87	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4921.9s	88	
+4922.0s	89	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.0s	90	
+4922.1s	91	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.1s	92	
+4922.2s	93	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.2s	94	
+4922.3s	95	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.3s	96	
+4922.4s	97	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.4s	98	
+4922.5s	99	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.5s	100	
+4922.6s	101	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.6s	102	
+4922.7s	103	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.7s	104	
+4922.8s	105	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.8s	106	
+4922.9s	107	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.9s	108	
+4922.9s	109	
+4922.9s	110	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              |  687kB / 4.71GB            [A[A[A
+4922.9s	111	
+4922.9s	112	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4922.9s	113	
+4922.9s	114	
+4922.9s	115	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              |  687kB / 4.71GB            [A[A[A
+Processing Files (1 / 2)      :   0%|              | 1.21MB / 4.71GB,  110kB/s  
+4923.0s	116	
+New Data Upload               :   1%|▏             |  687kB / 67.0MB, 64.8kB/s  [A
+4923.0s	117	
+4923.0s	118	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.0s	119	
+4923.0s	120	
+4923.1s	121	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              |  687kB / 4.71GB            [A[A[A
+4923.1s	122	
+4923.1s	123	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.1s	124	
+4923.1s	125	
+4923.2s	126	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              |  687kB / 4.71GB            [A[A[A
+4923.2s	127	
+4923.2s	128	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.2s	129	
+4923.2s	130	
+4923.3s	131	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              |  687kB / 4.71GB            [A[A[A
+4923.3s	132	
+4923.3s	133	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.3s	134	
+4923.3s	135	
+4923.4s	136	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              |  687kB / 4.71GB            [A[A[A
+4923.4s	137	
+4923.4s	138	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.4s	139	
+4923.4s	140	
+4923.5s	141	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              |  687kB / 4.71GB            [A[A[A
+4923.5s	142	
+4923.5s	143	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.5s	144	
+4923.5s	145	
+4923.5s	146	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 2.06MB / 4.71GB            [A[A[A
+Processing Files (1 / 2)      :   0%|              | 2.59MB / 4.71GB,  232kB/s  
+4923.6s	147	
+New Data Upload               :   2%|▏             | 2.06MB /  134MB,  189kB/s  [A
+4923.6s	148	
+4923.6s	149	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.6s	150	
+4923.6s	151	
+4923.7s	152	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 2.06MB / 4.71GB            [A[A[A
+4923.7s	153	
+4923.7s	154	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.7s	155	
+4923.7s	156	
+4923.8s	157	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 2.06MB / 4.71GB            [A[A[A
+4923.8s	158	
+4923.8s	159	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.8s	160	
+4923.8s	161	
+4923.8s	162	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 3.44MB / 4.71GB            [A[A[A
+Processing Files (1 / 2)      :   0%|              | 3.96MB / 4.71GB,  352kB/s  
+4923.9s	163	
+New Data Upload               :   3%|▎             | 3.44MB /  134MB,  310kB/s  [A
+4923.9s	164	
+4923.9s	165	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4923.9s	166	
+4923.9s	167	
+4924.0s	168	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 3.44MB / 4.71GB            [A[A[A
+4924.0s	169	
+4924.0s	170	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4924.0s	171	
+4924.0s	172	
+4924.0s	173	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 5.50MB / 4.71GB            [A[A[A
+Processing Files (1 / 2)      :   0%|              | 6.02MB / 4.71GB,  535kB/s  
+4924.1s	174	
+New Data Upload               :   4%|▌             | 5.50MB /  134MB,  494kB/s  [A
+4924.1s	175	
+4924.1s	176	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4924.1s	177	
+4924.1s	178	
+4924.2s	179	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 5.50MB / 4.71GB            [A[A[A
+4924.2s	180	
+4924.2s	181	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4924.2s	182	
+4924.2s	183	
+4924.2s	184	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 8.24MB / 4.71GB            [A[A[A
+Processing Files (1 / 2)      :   0%|              | 8.77MB / 4.71GB,  776kB/s  
+4924.3s	185	
+New Data Upload               :   6%|▊             | 8.24MB /  134MB,  736kB/s  [A
+4924.3s	186	
+4924.3s	187	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4924.3s	188	
+4924.3s	189	
+4924.4s	190	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 8.24MB / 4.71GB            [A[A[A
+4924.4s	191	
+4924.4s	192	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4924.4s	193	
+4924.4s	194	
+4924.4s	195	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 11.7MB / 4.71GB            [A[A[A
+Processing Files (1 / 2)      :   0%|              | 12.2MB / 4.71GB, 1.07MB/s  
+4924.5s	196	
+New Data Upload               :   6%|▊             | 11.7MB /  201MB, 1.03MB/s  [A
+4924.5s	197	
+4924.5s	198	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4924.5s	199	
+4924.5s	200	
+4924.6s	201	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 11.7MB / 4.71GB            [A[A[A
+4924.6s	202	
+4924.6s	203	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4924.6s	204	
+4924.6s	205	
+4924.6s	206	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 16.5MB / 4.71GB            [A[A[A
+Processing Files (1 / 2)      :   0%|              | 17.0MB / 4.71GB, 1.49MB/s  
+4924.7s	207	
+New Data Upload               :   8%|█▏            | 16.5MB /  201MB, 1.45MB/s  [A
+4924.7s	208	
+4924.7s	209	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4924.7s	210	
+4924.7s	211	
+4924.8s	212	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 16.5MB / 4.71GB            [A[A[A
+4924.8s	213	
+4924.8s	214	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4924.8s	215	
+4924.8s	216	
+4924.8s	217	
+  ...6m_8k/jlfm_376m_latest.pt:   0%|              | 18.5MB / 4.71GB            [A[A[A
+Processing Files (1 / 2)      :   0%|              | 19.1MB / 4.71GB, 1.65MB/s  
+4925.0s	218	
+New Data Upload               :   9%|█▎            | 18.5MB /  201MB, 1.61MB/s  [A
+4925.0s	219	
+4925.0s	220	
+  ...jlfm_376m_8k/val_cache.pt: 100%|██████████████|  527kB /  527kB            [A[A
+4925.0s	221	
+4925.0s	222	
+4925.0s	223	
+  ...6m_8k/jlfm_376m_latest.pt:   1%|              | 24.0MB / 4.71GB            [A[A[A
+Processing Files (1 / 2)      :   1%|              | 24.6MB / 4.71GB, 2.13MB/s  
+4925.1s	224	
+New Data Upload  
